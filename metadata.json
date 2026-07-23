@@ -1,0 +1,6 @@
+{
+  "name": "ロイロノート テスト作成ツール",
+  "description": "ロイロノート・スクールのテストテンプレートCSV作成・AI問題自動生成アプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
